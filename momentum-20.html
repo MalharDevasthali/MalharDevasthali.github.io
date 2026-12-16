@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momentum 20: Live Equity Momentum Portfolio · Malhar Devasthali</title>
+<meta name="description" content="Monthly rules-based portfolio of the 20 strongest Nifty MidSmallcap 400 stocks, run live on Zerodha Kite. 30.5% CAGR vs 14.9% for the index in a 2017-2026 backtest, after costs.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Momentum 20: Live Equity Momentum Portfolio">
+<meta property="og:description" content="Monthly rules-based portfolio of the 20 strongest Nifty MidSmallcap 400 stocks, run live on Zerodha Kite. 30.5% CAGR vs 14.9% for the index in a 2017-2026 backtest, after costs.">
+<meta property="og:image" content="https://malhardevasthali.github.io/img/og-mom.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:url" content="https://malhardevasthali.github.io/momentum-20.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="badge">MD</span>Malhar Devasthali</a>
+    <nav aria-label="Pages">
+      <a href="index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn sm" href="contact.html">Start a project</a>
+  </div>
+</header>
+
+<main class="wrap page">
+<div class="case-page">
+<article class="card">
+  <a class="crumb" href="work.html">&larr; All projects</a>
+  <h1 class="pt" style="font-size:clamp(30px,3.6vw,42px)">Momentum 20: Nifty MidSmallcap Equity Momentum</h1>
+  <p class="meta"><span class="status">Live</span>, equity, monthly rebalance, 20 stocks</p>
+  <p class="what">Once a month it ranks the Nifty MidSmallcap 400 by past return, holds the strongest 20 stocks and replaces
+    the ones that weaken. Backtested Feb 2017 to Oct 2026, after costs, without survivorship bias.
+    <a class="gh" href="https://github.com/MalharDevasthali/Nifty-MidSmallcap-Equity-Momentum-Portfolio">Code on GitHub</a></p>
+
+  <div class="stats">
+    <div class="stat"><b>30.5%</b><span>CAGR (index: 14.9%)</span></div>
+    <div class="stat"><b>₹13.4 L</b><span>from ₹1 lakh (index: ₹3.9 L)</span></div>
+    <div class="stat"><b>9</b><span>variants tested</span></div>
+    <div class="stat"><b>365</b><span>NSE releases used to rebuild the index</span></div>
+  </div>
+
+  <div class="chart-box" id="c2">
+    <div class="chart-title">Growth of ₹1 lakh</div>
+    <div class="chart-sub">Year-end value. 2026 runs to October.</div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Momentum 20 (live)</span><span><i style="background:var(--muted-series)"></i>Nifty MidSmallcap 400 index</span></div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h4>How I chose the rules</h4>
+      <ul>
+        <li><b>Honest data first:</b> rebuilt the index month by month from NSE press releases, so stocks that later crashed or delisted are included.</li>
+        <li><b>A grid, not one setting:</b> 3 look-backs × 3 exit ranks. Neighbouring settings all did well, so the effect is likely real.</li>
+        <li><b>Chose on structure, not rank:</b> 12-month / top-30 ties its rival but trades ~22% less, saving cost and tax every year.</li>
+      </ul>
+      <table class="grid" id="grid" aria-label="CAGR of the 9 variants"></table>
+      <div class="grid-note">CAGR by ranking period and exit rank. Outlined: live model.</div>
+    </div>
+    <div>
+      <h4>Engineering</h4>
+      <ul>
+        <li>Ranks with live prices at 3:10 PM on the last trading day; a web page shows every order and waits for my OK.</li>
+        <li>Sells first, then funds the buys from them; no order after the 3:25 PM deadline.</li>
+        <li>Keeps its own SQLite ledger, matched to Zerodha's contract-note charges to the rupee.</li>
+        <li>Retries on network errors and rate limits; caches the index list and holidays.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="next"><a href="ai-video.html">&larr; AI Video Pipeline</a><a href="work.html">All projects &rarr;</a></div>
+</article>
+</div>
+
+  <footer>
+    <span>&copy; 2026 Malhar Devasthali. Backtest results are not a promise of future returns, and nothing here is investment advice.</span>
+    <nav><a href="Malhar_Devasthali_Resume.pdf" target="_blank" rel="noopener">Resume</a><a href="https://www.linkedin.com/in/malhardevasthali/">LinkedIn</a><a href="https://github.com/MalharDevasthali">GitHub</a></nav>
+  </footer>
+</main>
+
+<script src="js/site.js"></script>
+</body>
+</html>

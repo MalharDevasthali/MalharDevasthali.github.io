@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Video Editing Pipeline · Malhar Devasthali</title>
+<meta name="description" content="Case study: an agentic pipeline, built with Claude Code, that adds slides, charts and animations to videos while the creator keeps every editorial call.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Video Editing Pipeline · Malhar Devasthali">
+<meta property="og:description" content="Case study: an agentic pipeline, built with Claude Code, that adds slides, charts and animations to videos while the creator keeps every editorial call.">
+<meta property="og:image" content="https://malhardevasthali.github.io/img/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:url" content="https://malhardevasthali.github.io/ai-video.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="badge">MD</span>Malhar Devasthali</a>
+    <nav aria-label="Pages">
+      <a href="index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn sm" href="contact.html">Start a project</a>
+  </div>
+</header>
+
+<main class="wrap page">
+<div class="case-page">
+<article class="card">
+  <a class="crumb" href="work.html">&larr; All projects</a>
+  <span class="kicker">Artificial intelligence</span>
+  <h1 class="pt" style="font-size:clamp(30px,3.6vw,42px)">AI Video Editing Pipeline</h1>
+  <p class="meta"><span class="status">In use</span>, agentic AI with Claude Code, Python, HTML-to-video motion graphics</p>
+  <p class="what">I record and cut my investing-education videos myself. Adding slides, charts and animations by hand took longer than
+    making the video. So I built a pipeline where an AI agent does the whole visual layer, while every editorial call stays with me.</p>
+
+  <h4 style="margin:0 0 8px;color:var(--accent);font-size:16px">The pipeline</h4>
+  <ol class="flow">
+    <li><b>S1</b>Transcribe to get word timings</li>
+    <li><b>S2</b>Optional silence detection, off by default</li>
+    <li class="ai"><b>S3</b>Match my on-video cues to the transcript</li>
+    <li class="ai"><b>S4</b>Agent designs and renders every graphic</li>
+    <li><b>S5</b>Assemble overlays on the footage</li>
+    <li><b>S6</b>Clean audio, music and sound effects</li>
+    <li><b>S7</b>One final 1440p60 export</li>
+  </ol>
+
+  <div class="cols">
+    <div>
+      <h4>Product decisions</h4>
+      <ul>
+        <li><b>Clear human/AI split:</b> I own cuts, hook and order; the agent owns visuals. The agent never touches the footage unless I ask.</li>
+        <li><b>Rules as a written spec:</b> editing guides the agent reads every run, plus a plain-language copy for me. New feedback becomes a rule, so quality compounds.</li>
+        <li><b>Fast feedback loop:</b> iterate on 540p previews and single graphics; the expensive full render runs once at the end.</li>
+        <li><b>Accessibility:</b> palette rules for a colour-blind creator, built into every template.</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Engineering</h4>
+      <ul>
+        <li>Built with Claude Code: I set the goals and rules and reviewed every preview; the agent wrote and ran the code.</li>
+        <li>Motion graphics written as HTML and rendered to video with HyperFrames; a stalled render fails fast and retries on its own.</li>
+        <li>Charts drawn from my real backtest data; FFmpeg for compositing and the final export.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="next"><a href="work.html">&larr; All projects</a><a href="momentum-20.html">Momentum 20 &rarr;</a></div>
+</article>
+</div>
+
+  <footer>
+    <span>&copy; 2026 Malhar Devasthali. Backtest results are not a promise of future returns, and nothing here is investment advice.</span>
+    <nav><a href="Malhar_Devasthali_Resume.pdf" target="_blank" rel="noopener">Resume</a><a href="https://www.linkedin.com/in/malhardevasthali/">LinkedIn</a><a href="https://github.com/MalharDevasthali">GitHub</a></nav>
+  </footer>
+</main>
+
+<script src="js/site.js"></script>
+</body>
+</html>
